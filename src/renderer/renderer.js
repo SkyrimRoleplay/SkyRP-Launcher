@@ -5,8 +5,8 @@ document.getElementById('btn-close').addEventListener('click',    () => window.e
 
 // ── External nav links ────────────────────────────────────────────────────────
 const EXTERNAL_URLS = {
-  website: 'https://frostfall.online',   // e.g. 'https://frostfall.example.com'
-  discord: 'https://discord.gg/frostfallrp',   // e.g. 'https://discord.gg/...'
+  website: 'https://skyrimroleplay.co.uk/',   // e.g. 'https://skyrp.example.com'
+  discord: 'https://discord.gg/xKY4Nud2rz',   // e.g. 'https://discord.gg/...'
 }
 
 document.querySelectorAll('.topnav-link[data-href]').forEach(link => {
@@ -479,8 +479,8 @@ const newsGrid = document.getElementById('news-grid')
 const FALLBACK_NEWS = [
   {
     title: 'The Launcher Has Arrived',
-    body:  'The Frostfall launcher is now available.',
-    date:  'Apr 14, 2026',
+    body:  'The SkyRP launcher is now available.',
+    date:  'Jun 4, 2026',
     tag:   'UPDATE',
     image: null,
   }

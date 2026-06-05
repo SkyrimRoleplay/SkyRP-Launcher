@@ -1,7 +1,7 @@
 {
   "name": "skyrp-launcher",
   "version": "0.1.1",
-  "description": "Launcher for the Skyrim Roleplay roleplay server",
+  "description": "Launcher for the Skyrim Roleplay server",
   "main": "src/main.js",
   "author": "F02K and Suraru",
   "license": "AGPL",
