@@ -20,7 +20,7 @@ const vortex = require('./vortex')
 const isDev = process.argv.includes('--dev')
 
 // ── Dev logger ────────────────────────────────────────────────────────────────
-const LOG_FILE = isDev ? path.join(require('os').tmpdir(), 'frostfall-install.log') : null
+const LOG_FILE = isDev ? path.join(require('os').tmpdir(), 'skyrp-install.log') : null
 
 function log(...args) {
   const line = args.join(' ')
@@ -29,7 +29,7 @@ function log(...args) {
 }
 
 if (LOG_FILE) {
-  fs.writeFileSync(LOG_FILE, `=== frostfall install log ${new Date().toISOString()} ===\n`)
+  fs.writeFileSync(LOG_FILE, `=== skyrp install log ${new Date().toISOString()} ===\n`)
   console.log('[dev] logging to', LOG_FILE)
 }
 
@@ -478,7 +478,7 @@ async function runDirectInstall() {
   const srv = activeServer()
   if (!srv) return abort('No server selected — open Settings and choose a server.')
 
-  const tempZip = path.join(os.tmpdir(), 'frostfall-client.zip')
+  const tempZip = path.join(os.tmpdir(), 'skyrp-client.zip')
 
   // Fetch serverinfo once so writeClientSettings knows offline vs online mode.
   let serverInfo = null
@@ -564,7 +564,7 @@ async function runVortexInstall() {
   const srv = activeServer()
   if (!srv) return abort('No server selected — open Settings and choose a server.')
 
-  const tempZip = path.join(os.tmpdir(), 'frostfall-client.zip')
+  const tempZip = path.join(os.tmpdir(), 'skyrp-client.zip')
 
   // Fetch serverinfo once so writeClientSettings knows offline vs online mode.
   let serverInfo = null
@@ -802,7 +802,7 @@ function fetchNexusFileId(nexusId, apiKey) {
       path:     `/v1/games/skyrimspecialedition/mods/${nexusId}/files.json?category=main`,
       headers:  {
         apikey:           apiKey,
-        'User-Agent':     'Frostfall-Launcher/1.0.0',
+        'User-Agent':     'SkyRP-Launcher/1.0.0',
         accept:           'application/json',
       },
     }

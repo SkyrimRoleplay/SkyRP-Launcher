@@ -1,8 +1,9 @@
-# Frostfall Launcher
+# Skyrim Roleplay Launcher
 
-Desktop launcher for the Frostfall SkyMP roleplay server. Handles Discord authentication, client file installation, mod management via Vortex, and launching Skyrim through SKSE.
+Desktop launcher for the Skyrim Roleplay SkyMP server. Handles Discord authentication, client file installation, mod management via Vortex, and launching Skyrim through SKSE.
+Original by the Frostfall team: https://github.com/F02K/Frostfall-Launcher
 
-Pre-built installers are available at **https://frostfall.online**.
+Pre-built installers are available at **https://skyrimroleplay.co.uk/**.
 
 ---
 
@@ -23,7 +24,7 @@ Pre-built installers are available at **https://frostfall.online**.
 src/
   main.js          Main process: window, IPC handlers, OAuth flow, install, launch
   preload.js       Context-isolated bridge — exposes window.electronAPI to renderer
-  config.js        API_URL from env (defaults to https://api.frostfall.online)
+  config.js        API_URL from env (defaults to https://api.skyrimroleplay.co.uk/)
   vortex.js        Vortex detection (registry), profile reading (LevelDB), mod lookup
   renderer/
     index.html     UI shell: topbar, content grid, modals
@@ -131,7 +132,7 @@ Online mode:
 {
   "server-ip": "...",
   "server-port": 7777,
-  "master": "https://api.frostfall.online",
+  "master": "https://api.skyrimroleplay.co.uk/",
   "server-master-key": "<key>",
   "gameData": { "session": "<token>" }
 }
@@ -180,7 +181,7 @@ Online mode:
 
 | Variable | Default | Purpose |
 |----------|---------|---------|
-| `API_URL` | `https://api.frostfall.online` | Backend base URL |
+| `API_URL` | `https://api.skyrimroleplay.co.uk/` | Backend base URL |
 
 In development, set via `.env`. In packaged builds, set as a system environment variable or leave default.
 
