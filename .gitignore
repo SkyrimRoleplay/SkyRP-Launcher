@@ -141,3 +141,4 @@ vite.config.ts.timestamp-*
 package-lock.json
 package-lock.json
 /.claude
+package-lock.json
